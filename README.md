@@ -15,6 +15,8 @@ Live portal: **https://cainstudio.github.io/cain42-rsi-portal/**
 | [KSR-85](https://github.com/cainstudio/cain42-ksr85) | can a synthesized operator repair the hard class? | **13.3% vs 0.0%** (Holm 7e-04); held-out +0.014 n.s. | mechanism **PASS**, capability **NULL** |
 | [KSR-86](https://github.com/cainstudio/cain42-ksr86) | does scaling it to ≥50% move capability / beat the human rule? | 17.4%, +0.024 (Holm .059), −0.005 vs human | **all three bars missed** |
 | [KSR-87](https://github.com/cainstudio/cain42-ksr87) | is the residual class higher-arity? | **0/31** at 2-ary, **31/31** at 3-ary; admission needs ~98% coverage | boundary **found** |
+| [KSR-88](https://github.com/cainstudio/cain42-ksr88) | can a compact polynomial recover the operator from the same evidence? | **13/13 exact**, 8/8 admitted at 70/30; transfer 0.227 | evidence **PASS**, reuse **FAIL** |
+| [KSR-89](https://github.com/cainstudio/cain42-ksr89) | is it the same operator across tasks? | argument isolation PASS; identity **0/3** (affine gauge) | identity **FAIL** |
 
 ## The bottleneck, stated exactly
 
