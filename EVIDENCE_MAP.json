@@ -1,0 +1,10 @@
+{"schema":"cain42.rsi.evidence_map.v1",
+ "status_line":"AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+ "records":[
+  {"id":"KSR-83","repo":"cainstudio/cain42-ksr83","seeds":16,"arms":10,"verdict":"PARTIAL","headline":"certified invention 16/16; +0.398 capability; meta FAIL"},
+  {"id":"KSR-81R-replay","repo":"cainstudio/cain42-ksr81r-engine-replay","seeds":8,"arms":16,"verdict":"PASS_SUBSET","headline":"15/16 arms bit-identical"},
+  {"id":"KSR-84","repo":"cainstudio/cain42-ksr84","seeds":12,"arms":5,"verdict":"NULL","headline":"observation does not help; 0/116 hard class"},
+  {"id":"KSR-85","repo":"cainstudio/cain42-ksr85","seeds":12,"arms":5,"verdict":"PARTIAL","headline":"13.3% hard-class repair, held-out n.s."},
+  {"id":"KSR-86","repo":"cainstudio/cain42-ksr86","seeds":10,"arms":4,"verdict":"FAIL_BARS","headline":"17.4% vs 50% bar; human not beaten"},
+  {"id":"KSR-87","repo":"cainstudio/cain42-ksr87","tasks":31,"verdict":"BOUNDARY","headline":"0/31 2-ary, 31/31 3-ary; admission needs 98% coverage"}],
+ "open_problem":"composed-argument invention to reduce the parameter count below m^k"}
